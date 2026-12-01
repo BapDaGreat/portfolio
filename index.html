@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dayle Angelo Peña — Web Designer &amp; Developer</title>
+<meta name="description" content="Portfolio of Dayle Angelo Peña, a web designer and full-stack developer based in General Santos City, Philippines. Brand sites, web apps, and AI-assisted builds.">
+<meta property="og:title" content="Dayle Angelo Peña — Web Designer & Developer">
+<meta property="og:description" content="Brand sites, web apps, and AI-assisted builds, designed and shipped end to end.">
+<meta property="og:image" content="https://bapdagreat.github.io/portfolio/assets/mystica.webp">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0d0c; --bg2:#161412; --card:#1b1916; --line:#2c2925; --text:#f3eee6; --muted:#a59d92;
+  --accent:#e8b77c; --accent2:#c98a4b; --radius:18px;
+  --serif:"Instrument Serif",Georgia,serif; --sans:Inter,system-ui,-apple-system,Segoe UI,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(900px 500px at 85% -10%,rgba(232,183,124,.13),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(201,138,75,.07),transparent 60%)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(14,13,12,.72);border-bottom:1px solid rgba(255,255,255,.05)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-size:24px;letter-spacing:.01em}
+.logo span{color:var(--accent);font-style:italic}
+.navlinks{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.navlinks a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:500;transition:transform .25s,background .25s,border-color .25s,color .25s;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#1a1208}
+.btn-primary:hover{background:#f2c995;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.btn-sm{padding:9px 16px;font-size:13px}
+
+/* hero */
+.hero{padding:110px 0 90px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#7bd88f;box-shadow:0 0 0 4px rgba(123,216,143,.15);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(123,216,143,0)}}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,8.2vw,112px);line-height:.98;letter-spacing:-.02em;margin:26px 0 28px}
+h1 em{color:var(--accent);font-style:italic}
+.lead{max-width:640px;font-size:clamp(17px,1.6vw,19px);color:var(--muted)}
+.lead strong{color:var(--text);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.meta b{color:var(--text);font-weight:500}
+
+/* sections */
+section{padding:90px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,60px);line-height:1;letter-spacing:-.01em}
+h2 em{font-style:italic;color:var(--accent)}
+.sec-head p{max-width:420px;color:var(--muted);font-size:15px}
+
+/* work */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .45s}
+.card:hover{transform:translateY(-6px);border-color:#4a4239;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.card.feature{grid-column:span 2;display:grid;grid-template-columns:1.45fr 1fr}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#222;border-bottom:1px solid var(--line)}
+.card.feature .thumb{aspect-ratio:auto;min-height:360px;border-bottom:0;border-right:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb img{transform:scale(1.04)}
+.thumb .bar{position:absolute;top:0;left:0;right:0;height:26px;background:rgba(20,18,16,.85);display:flex;align-items:center;gap:6px;padding:0 10px;z-index:2;backdrop-filter:blur(6px)}
+.thumb .bar i{width:8px;height:8px;border-radius:50%;background:#3b3631}
+.thumb .bar span{font-family:var(--mono);font-size:10.5px;color:#8d857a;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thumb img{padding-top:26px}
+.body{padding:26px 26px 24px;display:flex;flex-direction:column;flex:1}
+.card.feature .body{padding:36px 34px;justify-content:center}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+h3{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.05;margin-bottom:10px}
+.card.feature h3{font-size:42px}
+.desc{color:var(--muted);font-size:15px;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.tags span{font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:#cfc7bb;background:rgba(255,255,255,.02)}
+.link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--text)}
+.link svg{transition:transform .3s}
+.card:hover .link{color:var(--accent)}
+.card:hover .link svg{transform:translate(3px,-3px)}
+.stretch{position:absolute;inset:0;z-index:3}
+.card{position:relative}
+
+/* code cards */
+.grid.eng{margin-top:28px}
+.codeart{aspect-ratio:16/10;border-bottom:1px solid var(--line);background:linear-gradient(160deg,#1f1c18,#13110f);padding:44px 28px 24px;font-family:var(--mono);font-size:13px;line-height:1.8;color:#8d857a;position:relative;overflow:hidden}
+.codeart::after{content:"";position:absolute;width:260px;height:260px;right:-60px;bottom:-90px;border-radius:50%;background:radial-gradient(circle,rgba(232,183,124,.22),transparent 70%)}
+.codeart .k{color:var(--accent)} .codeart .s{color:#a8d0a0} .codeart .c{color:#5f584f} .codeart .f{color:#e9e2d6}
+.codeart .bar{position:absolute;top:0;left:0;right:0;height:26px;background:rgba(20,18,16,.85);display:flex;align-items:center;gap:6px;padding:0 10px}
+.codeart .bar i{width:8px;height:8px;border-radius:50%;background:#3b3631}
+.codeart .bar span{font-size:10.5px;margin-left:8px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.svc{background:var(--bg2);padding:34px 30px;transition:background .3s}
+.svc:hover{background:#1d1a17}
+.svc .num{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:22px}
+.svc h4{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin-bottom:10px}
+.svc p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.svc .tools{font-family:var(--mono);font-size:12px;color:#cfc7bb;line-height:1.9}
+.svc.wide{grid-column:span 1}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.how div{border-top:1px solid var(--line);padding-top:20px}
+.how b{display:block;font-weight:500;margin-bottom:6px}
+.how p{color:var(--muted);font-size:14.5px}
+
+/* contact */
+.contact{padding:110px 0 70px}
+.contact-box{border:1px solid var(--line);border-radius:28px;padding:clamp(36px,6vw,80px);background:linear-gradient(140deg,#1d1915,#12100e 60%);position:relative;overflow:hidden}
+.contact-box::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(232,183,124,.18),transparent 65%)}
+.contact h2{font-size:clamp(42px,6.5vw,84px);max-width:780px;position:relative}
+.contact p{color:var(--muted);max-width:540px;margin:22px 0 34px;position:relative}
+.contact .cta{position:relative;margin-top:0}
+.clist{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px;font-size:14px;color:var(--muted);position:relative}
+.clist a:hover{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:#7d766c;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+
+.card.feature.rev{grid-template-columns:1fr 1.45fr}
+.card.feature.rev .thumb{order:2;border-right:0;border-left:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
+.hero .meta{grid-column:1/-1}
+.collage{position:relative;height:460px}
+.collage figure{position:absolute;width:78%;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(0,0,0,.9);animation:float 9s ease-in-out infinite}
+.collage figure img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.collage .c1{top:0;right:0;transform:rotate(3deg)}
+.collage .c2{top:150px;left:0;transform:rotate(-4deg);animation-delay:-3s}
+.collage .c3{bottom:0;right:6%;transform:rotate(1.5deg);animation-delay:-6s;width:70%}
+@keyframes float{50%{translate:0 -10px}}
+@media (max-width:960px){.hero .wrap{grid-template-columns:1fr}.collage{display:none}.card.feature.rev .thumb{order:0;border-left:0}.card.feature.rev{grid-template-columns:1fr}}
+/* motion */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.hero .reveal{transition-delay:calc(var(--d,0)*110ms)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:960px){
+  .card.feature{grid-template-columns:1fr}
+  .card.feature .thumb{min-height:0;aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}
+  .card.feature .body{padding:26px}
+  .services{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .navlinks{display:none}
+  .hero{padding:70px 0 60px}
+  section{padding:64px 0}
+  .grid{grid-template-columns:1fr;gap:20px}
+  .card.feature{grid-column:span 1}
+  .card.feature h3,h3{font-size:30px}
+  .services{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr;gap:18px}
+  .meta{gap:8px 20px}
+  .contact{padding:70px 0 50px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Dayle <span>Peña</span></a>
+    <div class="navlinks"><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+    <a class="btn btn-primary btn-sm" href="mailto:daylepena@gmail.com?subject=Project%20enquiry">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+   <div>
+    <div class="eyebrow reveal" style="--d:0"><span class="dot"></span>Available for new projects · Remote</div>
+    <h1 class="reveal" style="--d:1">Web designer<br>&amp; <em>developer.</em></h1>
+    <p class="lead reveal" style="--d:2">Hi, I'm <strong>Dayle Angelo Peña</strong>. I design and build websites and web apps that look considered and work properly, from brand sites with real personality to booking platforms with a full back end. I take a project from Figma all the way to a fast, responsive site that's live and easy to maintain.</p>
+    <div class="cta reveal" style="--d:3">
+      <a class="btn btn-primary" href="mailto:daylepena@gmail.com?subject=Project%20enquiry">Email me
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      <a class="btn btn-ghost" href="#work">See selected work</a>
+      <a class="btn btn-ghost" href="https://www.dropbox.com/scl/fi/2wzw2feb21y74pr6a1f2w/RESUME_PENA_OCT_10.pdf?rlkey=sggu5vifnve56w9adpzabnmzr&amp;st=6e89wqun&amp;dl=0" target="_blank" rel="noopener">Résumé (PDF)</a>
+    </div>
+   </div>
+    <div class="collage reveal" style="--d:2" aria-hidden="true">
+      <figure class="c1"><img src="assets/mystica.webp" alt=""></figure>
+      <figure class="c2"><img src="assets/heypip.webp" alt=""></figure>
+      <figure class="c3"><img src="assets/topform.webp" alt=""></figure>
+    </div>
+    <div class="meta reveal" style="--d:4">
+      <div>Based in <b>General Santos City, Philippines</b></div>
+      <div>Works in <b>UTC+8</b>, overlaps with US, UK &amp; AU</div>
+      <div>Focus <b>Design · Front end · Full stack</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Selected <em>work</em></h2>
+      <p>A mix of client work, live products, and design concepts. Every one is live, so click through and try it.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card feature reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>bapdagreat.github.io/mystica</span></div><img src="assets/mystica.webp" alt="Mystica luxury stationery website homepage" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Brand concept · Agency pitch</div>
+          <h3>Mystica</h3>
+          <p class="desc">A luxury stationery and keepsake brand concept with bilingual English and Arabic typography, an interactive atelier, and refined motion, built as a pitch for Hold Media Agency.</p>
+          <div class="tags"><span>Art direction</span><span>UI design</span><span>Motion</span><span>HTML/CSS/JS</span></div>
+          <a class="link" href="https://bapdagreat.github.io/mystica/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://bapdagreat.github.io/mystica/" target="_blank" rel="noopener" aria-label="Open Mystica"></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>www.topform.global</span></div><img src="assets/topform.webp" alt="TOPFORM football coaching website" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Freelance client</div>
+          <h3>TOPFORM Global</h3>
+          <p class="desc">Website for a UK football coaching brand, built from the client's Figma designs into a fast, responsive site, with a Webflow version set up so they can edit it themselves.</p>
+          <div class="tags"><span>Figma → Webflow</span><span>Tailwind CSS</span><span>Responsive</span></div>
+          <a class="link" href="https://www.topform.global/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://www.topform.global/" target="_blank" rel="noopener" aria-label="Open TOPFORM Global"></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>brinely.info</span></div><img src="assets/brinely.webp" alt="bRineLy pickleball court booking web app" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Web app · Full stack</div>
+          <h3>bRineLy</h3>
+          <p class="desc">A pickleball court booking platform. Players find a club, pick a slot and book, and clubs manage their courts and confirmations from a staff dashboard.</p>
+          <div class="tags"><span>Next.js</span><span>Supabase</span><span>PostgreSQL</span><span>Transactional email</span></div>
+          <a class="link" href="https://brinely.info/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://brinely.info/" target="_blank" rel="noopener" aria-label="Open bRineLy"></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>bapdagreat.github.io/the-strong-collective</span></div><img src="assets/strong.webp" alt="The Strong Collective homepage redesign" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Redesign concept</div>
+          <h3>The Strong Collective</h3>
+          <p class="desc">A redesigned homepage and desktop banner for a fitness studio, with a bolder brand voice and a clearer path to booking a class.</p>
+          <div class="tags"><span>Web design</span><span>Brand refresh</span><span>Front end</span></div>
+          <a class="link" href="https://bapdagreat.github.io/the-strong-collective/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://bapdagreat.github.io/the-strong-collective/" target="_blank" rel="noopener" aria-label="Open The Strong Collective"></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>bapdagreat.github.io/hey-pip</span></div><img src="assets/heypip.webp" alt="Pip Marlow dietitian website concept" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Brand site concept</div>
+          <h3>Hey Pip</h3>
+          <p class="desc">A warm, playful website concept for a non-diet dietitian, with hand-drawn touches, friendly copy, and a simple booking flow.</p>
+          <div class="tags"><span>Web design</span><span>Illustration-led UI</span><span>HTML/CSS/JS</span></div>
+          <a class="link" href="https://bapdagreat.github.io/hey-pip/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://bapdagreat.github.io/hey-pip/" target="_blank" rel="noopener" aria-label="Open Hey Pip"></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>bapdagreat.github.io/usie</span></div><img src="assets/usie.webp" alt="Usie couples web app" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Product concept</div>
+          <h3>Usie</h3>
+          <p class="desc">A cute, couples-only private space for two, with two profiles, one shared feed, little games, and soft check-ins.</p>
+          <div class="tags"><span>Product design</span><span>UI/UX</span><span>Front end</span></div>
+          <a class="link" href="https://bapdagreat.github.io/usie/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://bapdagreat.github.io/usie/" target="_blank" rel="noopener" aria-label="Open Usie"></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>bapdagreat.github.io/vision-reality-landing</span></div><img src="assets/vision.webp" alt="Vision Reality glassmorphism landing page" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Landing page</div>
+          <h3>Vision Reality</h3>
+          <p class="desc">A high-end glassmorphism landing page with streamed background video and smooth, layered motion.</p>
+          <div class="tags"><span>React 19</span><span>Tailwind CSS v4</span><span>Motion</span><span>HLS video</span></div>
+          <a class="link" href="https://bapdagreat.github.io/vision-reality-landing/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://bapdagreat.github.io/vision-reality-landing/" target="_blank" rel="noopener" aria-label="Open Vision Reality"></a>
+        </div>
+      </article>
+
+      <article class="card feature rev reveal">
+        <div class="thumb"><div class="bar"><i></i><i></i><i></i><span>bapdagreat.github.io/attack-on-titan-beyond-the-walls</span></div><img src="assets/aot.webp" alt="Beyond the Walls interactive 3D scene" loading="lazy" width="1200" height="750"></div>
+        <div class="body">
+          <div class="kicker">Personal 3D experiment</div>
+          <h3>Beyond the Walls</h3>
+          <p class="desc">A fan-made, explorable real-time 3D world inspired by Attack on Titan, built to push what a browser can render.</p>
+          <div class="tags"><span>Three.js</span><span>React Three Fiber</span><span>Next.js</span><span>WebGL</span></div>
+          <a class="link" href="https://bapdagreat.github.io/attack-on-titan-beyond-the-walls/" target="_blank" rel="noopener">Visit site <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://bapdagreat.github.io/attack-on-titan-beyond-the-walls/" target="_blank" rel="noopener" aria-label="Open Beyond the Walls"></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="sec-head reveal" style="margin:80px 0 0">
+      <h2 style="font-size:clamp(30px,3.6vw,42px)">Engineering &amp; <em>AI</em></h2>
+      <p>Open-source builds beyond the browser.</p>
+    </div>
+    <div class="grid eng">
+      <article class="card reveal">
+        <div class="codeart" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>CatchGrade / classifier.kt</span></div>
+<span class="c">// on-device, offline inference</span><br>
+<span class="k">val</span> <span class="f">model</span> = Interpreter(loadModel(<span class="s">"tuna.tflite"</span>))<br>
+<span class="k">val</span> <span class="f">frame</span> = cameraX.capture()<br>
+<span class="k">val</span> <span class="f">grade</span> = model.classify(frame)<br>
+<span class="c">// → "Grade A · no defects"</span></div>
+        <div class="body">
+          <div class="kicker">Android · On-device AI</div>
+          <h3>CatchGrade</h3>
+          <p class="desc">An Android app that grades skipjack tuna from a camera photo using an on-device TensorFlow Lite model, so it works offline at the fish port.</p>
+          <div class="tags"><span>Kotlin</span><span>TensorFlow Lite</span><span>CameraX</span></div>
+          <a class="link" href="https://github.com/BapDaGreat/CatchGrade" target="_blank" rel="noopener">View on GitHub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://github.com/BapDaGreat/CatchGrade" target="_blank" rel="noopener" aria-label="Open CatchGrade on GitHub"></a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="codeart" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>ai-news-agent / pipeline.py</span></div>
+<span class="c"># runs on a schedule, no human in the loop</span><br>
+<span class="f">items</span> = ingest(feeds=<span class="s">RSS_FEEDS</span>)<br>
+<span class="f">digest</span> = claude.summarize(items)<br>
+discord.post(<span class="f">digest</span>)<br>
+<span class="c"># → posted to #ai-news</span></div>
+        <div class="body">
+          <div class="kicker">AI automation</div>
+          <h3>AI News Agent</h3>
+          <p class="desc">An autonomous pipeline that pulls AI news on a schedule, summarises it with an LLM, and posts a clean digest to Discord.</p>
+          <div class="tags"><span>Python</span><span>Claude API</span><span>RSS</span><span>Webhooks</span></div>
+          <a class="link" href="https://github.com/BapDaGreat/ai-news-agent" target="_blank" rel="noopener">View on GitHub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="stretch" href="https://github.com/BapDaGreat/ai-news-agent" target="_blank" rel="noopener" aria-label="Open AI News Agent on GitHub"></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>What I <em>do</em></h2>
+      <p>I can own the whole build or plug into your team for the part you need.</p>
+    </div>
+    <div class="services reveal">
+      <div class="svc"><div class="num">01</div><h4>Web design</h4><p>Brand-led sites and UI systems, designed in Figma and built so they stay easy to edit.</p><div class="tools">Figma · Webflow · Tailwind CSS · Design systems</div></div>
+      <div class="svc"><div class="num">02</div><h4>Front-end development</h4><p>Fast, responsive, accessible front ends with motion that feels intentional.</p><div class="tools">HTML · CSS · JavaScript / TypeScript · React · Next.js</div></div>
+      <div class="svc"><div class="num">03</div><h4>Back end &amp; data</h4><p>APIs, databases, auth and the boring-but-critical parts that keep an app reliable.</p><div class="tools">Python · FastAPI · Flask · PostgreSQL · Supabase</div></div>
+      <div class="svc"><div class="num">04</div><h4>AI automation</h4><p>LLM-powered workflows that gather, summarise and deliver information on their own.</p><div class="tools">Claude / GPT · Scheduled pipelines · Webhooks</div></div>
+      <div class="svc"><div class="num">05</div><h4>AI-assisted development</h4><p>I use modern AI coding tools to move fast, and I review every line before it ships.</p><div class="tools">Cursor · Claude · GitHub · Code review</div></div>
+      <div class="svc"><div class="num">06</div><h4>Android &amp; on-device AI</h4><p>Mobile apps that run machine-learning models on the phone itself, even offline.</p><div class="tools">Kotlin · TensorFlow Lite · CameraX</div></div>
+    </div>
+    <div class="how reveal">
+      <div><b>Clear communication</b><p>Regular updates, honest timelines, and a working preview link you can click through early.</p></div>
+      <div><b>Design and code together</b><p>The person designing your site is the one building it, so nothing gets lost in handoff.</p></div>
+      <div><b>Built to hand over</b><p>Clean, documented code or a tidy Webflow setup your team can keep updating.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <h2>Have a project in mind? <em>Let's talk.</em></h2>
+      <p>Tell me a little about what you're building and when you need it.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:daylepena@gmail.com?subject=Project%20enquiry">daylepena@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.dropbox.com/scl/fi/2wzw2feb21y74pr6a1f2w/RESUME_PENA_OCT_10.pdf?rlkey=sggu5vifnve56w9adpzabnmzr&amp;st=6e89wqun&amp;dl=0" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+      <div class="clist">
+        <a href="https://www.linkedin.com/in/dayle-pe%C3%B1a-5a758a238" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/BapDaGreat" target="_blank" rel="noopener">GitHub ↗</a>
+        <span>General Santos City, Philippines · UTC+8</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Dayle Angelo Peña</span>
+    <span>Designed &amp; built by me.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
